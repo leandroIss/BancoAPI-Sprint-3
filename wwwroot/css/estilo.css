@@ -1,0 +1,9 @@
+.saldo {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+tbody tr.linha-selecionada {
+  --bs-table-bg: #e7f1ff;
+}
